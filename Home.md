@@ -17,7 +17,8 @@ docker run -d --name=maxkb -p 8080:8080 -v ~/.maxkb:/var/lib/postgresql/data 1pa
 
 
 ## 实现原理
-<image width='800px' hight='450px' src='https://github.com/1Panel-dev/MaxKB/assets/52996290/682c37c1-0101-4b8b-98c6-644856bf04b9'></image>
+<image width='800px' hight='450px' src='https://github.com/1Panel-dev/MaxKB/assets/52996290/af504a10-4ffb-4f51-a696-3cd7dc724724'></image>
+
 
 
 ## 社区交流
