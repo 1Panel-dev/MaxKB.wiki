@@ -7,7 +7,7 @@ https://huggingface.co/Qwen/Qwen1.5-0.5B-Chat-GGUF/tree/main
 <image width='800px' hight='450px' src='https://github.com/1Panel-dev/MaxKB/assets/52996290/f554554f-a12e-42f9-9740-c20337945d45'></image>
 
 
-## 9.2 上传刚下好的Qwen1.5-0.5B-Chat-GGUF模型文件到离线服务器
+## 9.2 上传 Qwen1.5-0.5B-Chat-GGUF 模型离线文件到 Ollama 所在服务器
 
 ## 9.3 创建Ollama Modelfile
 
