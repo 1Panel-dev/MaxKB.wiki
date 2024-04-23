@@ -1,5 +1,5 @@
 本文以在 Ollama 中离线部署 qwen:0.5b 模型为例。
-## 1 下载模型
+## 1. 下载模型
 访问 huggingface 下载 qwen1_5-0_5b-chat-q5_k_m.gguf 模型。
 ```
 https://huggingface.co/Qwen/Qwen1.5-0.5B-Chat-GGUF/tree/main
@@ -7,9 +7,9 @@ https://huggingface.co/Qwen/Qwen1.5-0.5B-Chat-GGUF/tree/main
 <image width='800px' hight='450px' src='https://github.com/1Panel-dev/MaxKB/assets/52996290/f554554f-a12e-42f9-9740-c20337945d45'></image>
 
 
-## 2 上传 Qwen1.5-0.5B-Chat-GGUF 模型离线文件到 Ollama 所在服务器
+## 2. 上传 Qwen1.5-0.5B-Chat-GGUF 模型离线文件到 Ollama 所在服务器
 
-## 3 创建Ollama Modelfile
+## 3. 创建Ollama Modelfile
 
 创建一个名为 Modelfile 的文件，内容如下：
 ```
@@ -28,7 +28,7 @@ PARAMETER stop "<|im_end|>"
 <image width='800px' hight='450px' src='https://github.com/1Panel-dev/MaxKB/assets/52996290/c67da913-01e3-492c-ac1e-7d7ed32638ff'></image>
 
 
-## 4 在Ollama中创建模型
+## 4. 在Ollama中创建模型
 执行以下命令，创建模型：
 ```
 ollama create qwen:0.5b -f Modelfile
@@ -39,7 +39,7 @@ ollama list
 ```
 <img width="629" alt="image" src="https://github.com/1Panel-dev/MaxKB/assets/52996290/8ae1a5cd-d7ea-472d-8949-cea7f5912c12">
 
-## 5 在 MaxKB中 添加 Ollama 模型 对接上面创建的 qwen:0.5b 模型
+## 5. 在 MaxKB中 添加 Ollama 模型 对接上面创建的 qwen:0.5b 模型
 
 <image width='800px' hight='450px' src='https://github.com/1Panel-dev/MaxKB/assets/52996290/01a61609-e678-4eb3-8833-4bcdaa79a775'></image>
 
