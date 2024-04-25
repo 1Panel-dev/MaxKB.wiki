@@ -1,4 +1,7 @@
-本文以在 Ollama 中离线部署 qwen:0.5b 模型为例。
+
+# 如果你没有离线部署 LLM 模型的需求，请直接查看[如何在线添加模型](https://github.com/1Panel-dev/MaxKB/wiki/2.3-%E6%A8%A1%E5%9E%8B%E7%AE%A1%E7%90%86)
+
+本文以在 Ollama 中 **离线部署**  qwen:0.5b 模型为例。
 ## 1. 下载模型
 访问 huggingface 下载 qwen1_5-0_5b-chat-q5_k_m.gguf 模型。
 ```
