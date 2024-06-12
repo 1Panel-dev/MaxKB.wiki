@@ -1,4 +1,4 @@
-# Halo 介绍
+
 [Halo](https://github.com/halo-dev/halo) [ˈheɪloʊ]，强大易用的开源建站工具。支持将文章内容同步至 MaxKB，并开启网页小助手。
 
 
