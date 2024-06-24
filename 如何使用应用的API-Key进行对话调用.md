@@ -2,7 +2,8 @@
 ```
 http://maxkb服务地址/doc/chat
 ```
-<img width="800px" alt="image" src="https://github.com/1Panel-dev/MaxKB/assets/52996290/9804c7e6-e7b0-4284-8699-314e0a2fb289">
+<img width="800" alt="image" src="https://github.com/1Panel-dev/MaxKB/assets/52996290/cbece4bd-eb90-4be5-96e7-9c2c6adab8dc">
+
 
 -  使用api-key进行认证
 
