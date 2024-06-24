@@ -1,6 +1,6 @@
 -  打开swagger文档
 ```
-http://maxkb服务地址/doc
+http://maxkb服务地址/doc/chat
 ```
 <img width="800px" alt="image" src="https://github.com/1Panel-dev/MaxKB/assets/52996290/9804c7e6-e7b0-4284-8699-314e0a2fb289">
 
